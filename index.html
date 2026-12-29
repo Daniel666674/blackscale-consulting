@@ -132,7 +132,7 @@ src="https://www.facebook.com/tr?id=1753512212293395&ev=PageView&noscript=1"
     <div class="hero__inner">
       <div class="hero__text">
         <h1 class="hero__headline">Pregúntale<br />a tu negocio.<br /><em>Que te conteste ya.</em></h1>
-        <p class="hero__sub"><strong id="heroHook">Miles de referencias y un cliente esperando en el mostrador.</strong> Construimos el sistema de inventario, ventas y cartera a la medida de <span id="heroBiz">tu ferretería</span>. Vamos a tu local, vemos cómo trabajas y entrenamos a tu equipo en persona.</p>
+        <p class="hero__sub"><strong id="heroHook">Cada pieza vale demasiado para vivir en un cuaderno.</strong> Construimos el sistema de inventario, ventas y cartera a la medida de <span id="heroBiz">tu joyería</span>. Vamos a tu local, vemos cómo trabajas y entrenamos a tu equipo en persona.</p>
         <div class="hero__cta">
           <a href="#contacto" class="btn hero__btn">Agenda tu diagnóstico gratis</a>
           <a href="services.html" class="hero__link">Ver qué incluye</a>
@@ -141,8 +141,7 @@ src="https://www.facebook.com/tr?id=1753512212293395&ev=PageView&noscript=1"
 
       <div class="demo" id="demo">
         <div class="demo__biz" role="group" aria-label="Elige tu tipo de negocio">
-          <button type="button" data-biz="ferreteria" aria-pressed="true">Ferretería</button>
-          <button type="button" data-biz="joyeria" aria-pressed="false">Joyería</button>
+          <button type="button" data-biz="joyeria" aria-pressed="true">Joyería</button>
           <button type="button" data-biz="tienda" aria-pressed="false">Tienda</button>
           <button type="button" data-biz="taller" aria-pressed="false">Taller</button>
           <button type="button" data-biz="distribuidora" aria-pressed="false">Distribuidora</button>
@@ -154,14 +153,14 @@ src="https://www.facebook.com/tr?id=1753512212293395&ev=PageView&noscript=1"
             <button type="button" data-ask="cartera" aria-pressed="false">¿Quién me debe?</button>
           </div>
           <div class="demo__answer" id="demoAnswer" aria-live="polite">
-            <p class="demo__caption">Tubo PVC de ½ pulgada</p>
-            <p class="demo__total">188 <small>tubos</small></p>
+            <p class="demo__caption">Anillo de esmeralda, oro 18 k</p>
+            <p class="demo__total">6 <small>piezas</small></p>
             <ul class="demo__rows">
-              <li><span class="demo__name">Mostrador</span><span class="demo__bar"><i style="width:11%"></i></span><span class="demo__val">18</span></li>
-              <li><span class="demo__name">Bodega</span><span class="demo__bar"><i style="width:100%"></i></span><span class="demo__val">164</span></li>
-              <li class="is-alert"><span class="demo__name">Sucursal Norte</span><span class="demo__bar"><i style="width:4%"></i></span><span class="demo__val">6</span></li>
+              <li class="is-alert"><span class="demo__name">Vitrina</span><span class="demo__bar"><i style="width:33%"></i></span><span class="demo__val">1</span></li>
+              <li><span class="demo__name">Caja fuerte</span><span class="demo__bar"><i style="width:100%"></i></span><span class="demo__val">3</span></li>
+              <li><span class="demo__name">Taller</span><span class="demo__bar"><i style="width:67%"></i></span><span class="demo__val">2</span></li>
             </ul>
-            <p class="demo__note is-alert">Sucursal Norte está por debajo del mínimo. Es hora de pedir.</p>
+            <p class="demo__note is-alert">Queda una sola en vitrina. Tienes tres más en la caja fuerte.</p>
           </div>
           <p class="demo__foot">Datos de ejemplo. El tuyo lleva tus productos, bodegas y clientes.</p>
         </div>
@@ -577,13 +576,9 @@ src="https://www.facebook.com/tr?id=1753512212293395&ev=PageView&noscript=1"
 
   <script>
     // Demo del hero: el visitante elige su negocio y le hace una pregunta al sistema.
-    // Los totales se calculan a partir de las filas. Enlace directo: index.html?negocio=joyeria
+    // Los totales se calculan a partir de las filas. Enlace directo: index.html?negocio=taller
     (function(){
       var DATA={
-        ferreteria:{biz:'tu ferretería',hook:'Miles de referencias y un cliente esperando en el mostrador.',
-          stock:{item:'Tubo PVC de ½ pulgada',unit:'tubos',rows:[['Mostrador',18],['Bodega',164],['Sucursal Norte',6,1]],note:'Sucursal Norte está por debajo del mínimo. Es hora de pedir.'},
-          ventas:{n:47,rows:[['Efectivo',1240000],['Transferencia',865000],['Datáfono',1475000]]},
-          cartera:[['Constructora Los Robles',2850000,'Venció hace 12 días',1],['Edificio Altamira',1180000,'Vence en 8 días'],['Hernán, maestro de obra',420000,'Vence en 3 días']]},
         joyeria:{biz:'tu joyería',hook:'Cada pieza vale demasiado para vivir en un cuaderno.',
           stock:{item:'Anillo de esmeralda, oro 18 k',unit:'piezas',rows:[['Vitrina',1,1],['Caja fuerte',3],['Taller',2]],note:'Queda una sola en vitrina. Tienes tres más en la caja fuerte.'},
           ventas:{n:9,rows:[['Efectivo',980000],['Transferencia',2650000],['Datáfono',3120000]]},
@@ -603,7 +598,7 @@ src="https://www.facebook.com/tr?id=1753512212293395&ev=PageView&noscript=1"
       };
       var demo=document.getElementById('demo'),out=document.getElementById('demoAnswer');
       if(!demo||!out)return;
-      var state={biz:'ferreteria',ask:'stock'};
+      var state={biz:'joyeria',ask:'stock'};
       function cop(n){return '$'+String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.');}
       function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;}
       function render(){
