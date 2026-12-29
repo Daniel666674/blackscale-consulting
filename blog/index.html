@@ -2,23 +2,23 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="../logo.svg">
+  <link rel="shortcut icon" href="../logo.svg">
+  <link rel="apple-touch-icon" href="../logo.svg">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Blog — Estrategia Comercial B2B | BlackScale Consulting</title>
   <meta name="description" content="Artículos sobre marketing B2B, ventas, infraestructura comercial y revenue growth para empresas en Colombia y Latinoamérica." />
-  <link rel="canonical" href="https://blackscale.co/blog/" />
+  <link rel="canonical" href="https://blackscale.consulting/blog/" />
   <meta property="og:title" content="Blog — BlackScale Consulting" />
   <meta property="og:description" content="Estrategia comercial B2B, marketing, ventas e infraestructura de revenue para empresas en Colombia." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://blackscale.co/blog/" />
+  <meta property="og:url" content="https://blackscale.consulting/blog/" />
   <meta property="og:locale" content="es_LA" />
   <meta property="og:site_name" content="BlackScale Consulting" />
 
-  <!-- Google Analytics 4 -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NF8WJBGXBX"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NF8WJBGXBX');</script>
 
   <link rel="stylesheet" href="../style.css" />
-  <style>body{font-family:var(--serif);font-size:18px;padding-top:88px;}</style>
+  <style>body{font-family:var(--serif);font-size:20px;padding-top:88px;}</style>
   <style>
     .blog-page-header {
       padding: 3.5rem 0 3rem;
@@ -185,6 +185,31 @@
     .blog-cta h3 { color: #F5F2EE; font-size: 1.25rem; margin: 0 0 .6rem; font-weight: 700; }
     .blog-cta p { color: #a09891; margin: 0 0 1.5rem; font-size: .92rem; }
   </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NF8WJBGXBX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-NF8WJBGXBX');
+</script>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1753512212293395');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1753512212293395&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 </head>
 <body>
 
@@ -195,11 +220,12 @@
         <img src="../Horizontal Blanco.svg" class="logo__img" alt="Blackscale">
       </a>
       <nav class="nav__links">
-        <a href="../services.html" data-i18n="nav.services">Services</a>
-        <a href="../why-us.html" data-i18n="nav.why">Why Us</a>
-        <a href="../process.html" data-i18n="nav.process">Process</a>
+        <a href="../services.html" data-i18n="nav.services">Servicios</a>
+        <a href="../why-us.html" data-i18n="nav.why">Por Qué Nosotros</a>
+        <a href="../process.html" data-i18n="nav.process">Proceso</a>
         <a href="../blog/" class="active" data-i18n="nav.blog">Blog</a>
-        <a href="../contact.html" class="btn btn--outline" data-i18n="nav.cta">Get in Touch</a>
+        <a href="../diagnostico.html" data-i18n="nav.diag">Diagnóstico</a>
+        <a href="../contact.html" class="btn btn--outline" data-i18n="nav.cta">Contáctanos</a>
       </nav>
       <button class="nav__burger" aria-label="Open menu">
         <span></span><span></span><span></span>
@@ -209,11 +235,12 @@
 
   <!-- MOBILE MENU -->
   <div class="mobile-menu" id="mobileMenu">
-    <a href="../services.html" data-i18n="nav.services">Services</a>
-    <a href="../why-us.html" data-i18n="nav.why">Why Us</a>
-    <a href="../process.html" data-i18n="nav.process">Process</a>
+    <a href="../services.html" data-i18n="nav.services">Servicios</a>
+    <a href="../why-us.html" data-i18n="nav.why">Por Qué Nosotros</a>
+    <a href="../process.html" data-i18n="nav.process">Proceso</a>
     <a href="../blog/" data-i18n="nav.blog">Blog</a>
-    <a href="../contact.html" data-i18n="nav.cta">Get in Touch</a>
+    <a href="../diagnostico.html" data-i18n="nav.diag">Diagnóstico</a>
+    <a href="../contact.html" data-i18n="nav.cta">Contáctanos</a>
     </div>
 
   <!-- PAGE HEADER -->
@@ -236,25 +263,31 @@
             <span class="blog-card__tag">Marketing &amp; Ventas B2B</span>
           </div>
           <div class="blog-card__body">
-            <div class="blog-card__meta">
-              <span>📅 28 Mar 2026</span>
-              <span>⏱ 9 min</span>
-            </div>
             <h2 class="blog-card__title">Los 7 Puntos de Fuga Entre Marketing y Ventas Que Están Matando Tu ROI (Y Cómo Cerrarlos)</h2>
             <p class="blog-card__excerpt">Tu equipo de marketing genera leads. Tu equipo de ventas dice que no sirven. Mientras tanto, el pipeline se desangra. Esto no es un problema de talento — es un problema de arquitectura. Mapea las 7 fugas más costosas y ciérralas con datos reales.</p>
             <a href="puntos-de-fuga-marketing-ventas-b2b.html" class="blog-card__link">Leer artículo →</a>
           </div>
         </article>
 
-        <!-- Coming soon cards -->
-        <article class="blog-card blog-card--soon">
+        <article class="blog-card">
+            <div class="blog-card__tag-bar">
+              <span class="blog-card__tag">Ventas B2B</span>
+            </div>
+            <div class="blog-card__body">
+              <h2 class="blog-card__title">Los 4 Indicadores Que Revelan Si Tu Pipeline B2B Está Sano o Se Está Muriendo</h2>
+              <p class="blog-card__excerpt">Framework con 4 KPIs para diagnosticar la salud real de tu pipeline de ventas B2B. Fórmulas, benchmarks actualizados y acciones correctivas inmediatas.</p>
+              <a href="indicadores-salud-pipeline-b2b.html" class="blog-card__link">Leer artículo →</a>
+            </div>
+          </article>
+        <!-- Post 3 -->
+        <article class="blog-card">
           <div class="blog-card__tag-bar">
-            <span class="blog-card__tag">Sales Enablement <span class="soon-badge">Próximamente</span></span>
+            <span class="blog-card__tag">Sales Enablement</span>
           </div>
           <div class="blog-card__body">
-            <div class="blog-card__meta"><span>Próximamente</span></div>
-            <h3 class="blog-card__title">Cómo Construir un Proceso Comercial B2B desde Cero</h3>
-            <p class="blog-card__excerpt">El playbook que tu equipo de ventas necesita para cerrar más negocios con menos esfuerzo.</p>
+            <h2 class="blog-card__title">Checklist de Habilitación Comercial B2B: 25 Puntos Para Mejorar Tu Equipo de Ventas Actual (Sin Reemplazarlo)</h2>
+            <p class="blog-card__excerpt">Diagnostica exactamente dónde tu equipo tiene gaps y toma acción sin rotación. Con benchmarks de industria y escala de diagnóstico 0–125.</p>
+            <a href="checklist-habilitacion-comercial-b2b.html" class="blog-card__link">Leer artículo →</a>
           </div>
         </article>
 
@@ -286,10 +319,10 @@
     <div class="footer__cta-strip">
       <div class="container footer__cta-inner">
         <div class="footer__cta-text">
-          <h3 data-i18n="footer.cta.h">Ready to scale your revenue?</h3>
-          <p data-i18n="footer.cta.p">Let's talk about your growth goals. No pitch, just strategy.</p>
+          <h3>¿Listo para escalar tu revenue?</h3>
+          <p>Hablemos de tus objetivos de crecimiento. Sin presentación corporativa, solo estrategia.</p>
         </div>
-        <a href="../contact.html" class="btn btn--primary" data-i18n="footer.contact_us">Contact Us</a>
+        <a href="../contact.html" class="btn btn--primary">Contáctanos</a>
       </div>
     </div>
     <div class="footer__main">
@@ -298,11 +331,11 @@
           <a href="../index.html" class="logo logo--footer">
             <img src="../Horizontal Blanco.svg" class="logo__img" alt="Blackscale">
           </a>
-          <p class="footer__desc" data-i18n="footer.desc">B2B Marketing &amp; Revenue Growth Consulting. We help ambitious companies build structured, measurable growth engines.</p>
+          <p class="footer__desc">Consultoría de Marketing B2B y Crecimiento Comercial. Ayudamos a empresas a construir motores de crecimiento estructurados y medibles.</p>
           <div class="footer__contact-info">
             <a href="mailto:Servicio@blackscale.consulting" class="footer__contact-link">
               <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
-              Servicio@blackscale.consulting
+              <span>Servicio@blackscale.consulting</span>
             </a>
           </div>
           <div class="footer__social">
@@ -312,41 +345,42 @@
           </div>
         </div>
         <div class="footer__col">
-          <h4 class="footer__col-title" data-i18n="footer.col.company">Company</h4>
+          <h4 class="footer__col-title">Empresa</h4>
           <ul class="footer__col-links">
-            <li><a href="../why-us.html" data-i18n="footer.co.why">Why Blackscale</a></li>
-            <li><a href="../process.html" data-i18n="footer.co.process">Our Process</a></li>
-            <li><a href="../contact.html" data-i18n="footer.co.contact">Contact</a></li>
+            <li><a href="../why-us.html">Por Qué Blackscale</a></li>
+            <li><a href="../process.html">Nuestro Proceso</a></li>
+            <li><a href="../contact.html">Contacto</a></li>
           </ul>
         </div>
         <div class="footer__col">
-          <h4 class="footer__col-title" data-i18n="footer.col.legal">Legal &amp; Policies</h4>
+          <h4 class="footer__col-title">Legal y Políticas</h4>
           <ul class="footer__col-links">
-            <li><a href="../legal.html#privacy" data-i18n="footer.legal.privacy">Privacy Policy</a></li>
-            <li><a href="../legal.html#data-management" data-i18n="footer.legal.data">Data Management</a></li>
-            <li><a href="../legal.html#terms" data-i18n="footer.legal.terms">Terms of Service</a></li>
-            <li><a href="../legal.html#cookies" data-i18n="footer.legal.cookie">Cookie Policy</a></li>
+            <li><a href="../legal.html#privacy">Política de Privacidad</a></li>
+            <li><a href="../legal.html#data-management">Gestión de Datos</a></li>
+            <li><a href="../legal.html#terms">Términos de Servicio</a></li>
+            <li><a href="../legal.html#cookies">Política de Cookies</a></li>
           </ul>
         </div>
       </div>
     </div>
     <div class="footer__bottom">
       <div class="container footer__bottom-inner">
-        <p class="footer__copy" data-i18n="footer.copy">&copy; 2026 Blackscale Consulting. All rights reserved.</p>
+        <p class="footer__copy">&copy; 2026 Blackscale Consulting. Todos los derechos reservados.</p>
         <div class="footer__bottom-links">
-          <a href="../legal.html#privacy" data-i18n="footer.bottom.privacy">Privacy</a>
-          <a href="../legal.html#terms" data-i18n="footer.bottom.terms">Terms</a>
-          <a href="../legal.html#cookies" data-i18n="footer.bottom.cookies">Cookies</a>
+          <a href="../legal.html#privacy">Privacidad</a>
+          <a href="../legal.html#terms">Términos</a>
+          <a href="../legal.html#cookies">Cookies</a>
         </div>
       </div>
     </div>
   </footer>
 
   <button id="back-to-top" aria-label="Back to top">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
   </button>
 
-  <script src="../translations.js"></script>
   <script src="../script.js"></script>
 </body>
 </html>
