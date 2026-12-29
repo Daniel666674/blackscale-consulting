@@ -21,12 +21,12 @@
       'footer.col.legal': 'Legal & Policies',
 
       // FOOTER SERVICE LINKS
-      'footer.svc.demand': 'Predictable Commercial Pipeline',
-      'footer.svc.revops': 'More Meetings with Decision-Makers',
-      'footer.svc.sales': 'Real Alignment: Marketing & Sales',
-      'footer.svc.abm': 'Faster Deal Closing',
-      'footer.svc.gtm': 'Expansion into New Markets',
-      'footer.svc.analytics': 'Data-Driven Growth',
+      'footer.svc.demand': 'Sistema de Inventario',
+      'footer.svc.revops': 'Sistema a la Medida (CRM / ERP)',
+      'footer.svc.sales': 'Sofía por WhatsApp',
+      'footer.svc.abm': 'Acompañamiento en persona',
+      'footer.svc.gtm': 'Soporte y mejoras mensuales',
+      'footer.svc.analytics': 'Sitio web',
 
       // FOOTER COMPANY LINKS
       'footer.co.why': 'Why Blackscale',
@@ -298,12 +298,12 @@
       'nav.cta': 'Cont\u00e1ctanos',
 
       // FOOTER CTA STRIP
-      'footer.cta.h': '\u00bfListo para escalar tus ingresos?',
-      'footer.cta.p': 'Hablemos de tus metas de crecimiento.',
+      'footer.cta.h': '¿Listo para tener tu negocio bajo control?',
+      'footer.cta.p': 'Agenda tu diagnóstico gratuito. Sin presentación corporativa: te mostramos cómo se vería tu sistema.',
       'footer.contact_us': 'Cont\u00e1ctanos',
 
       // FOOTER BRAND
-      'footer.desc': 'Consultor\u00eda de Marketing B2B y Crecimiento de Ingresos. Ayudamos a empresas ambiciosas a construir motores de crecimiento estructurados y medibles.',
+      'footer.desc': 'Sistemas de inventario, punto de venta y cartera hechos a la medida para negocios en Colombia. Precio fijo, entrega en 15 a 20 días y acompañamiento en persona.',
 
       // FOOTER COLUMN TITLES
       'footer.col.services': 'Servicios',
@@ -311,12 +311,12 @@
       'footer.col.legal': 'Legal y Pol\u00edticas',
 
       // FOOTER SERVICE LINKS
-      'footer.svc.demand': 'Pipeline Comercial Predecible',
-      'footer.svc.revops': 'M\u00e1s Reuniones con Decisores',
-      'footer.svc.sales': 'Alineaci\u00f3n Real: Marketing y Ventas',
-      'footer.svc.abm': 'Mayor Velocidad de Cierre',
-      'footer.svc.gtm': 'Expansi\u00f3n a Nuevos Mercados',
-      'footer.svc.analytics': 'Crecimiento Basado en Datos',
+      'footer.svc.demand': 'Sistema de Inventario',
+      'footer.svc.revops': 'Sistema a la Medida (CRM / ERP)',
+      'footer.svc.sales': 'Sofía por WhatsApp',
+      'footer.svc.abm': 'Acompañamiento en persona',
+      'footer.svc.gtm': 'Soporte y mejoras mensuales',
+      'footer.svc.analytics': 'Sitio web',
 
       // FOOTER COMPANY LINKS
       'footer.co.why': 'Por qu\u00e9 Blackscale',
