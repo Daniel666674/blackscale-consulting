@@ -104,7 +104,7 @@ src="https://www.facebook.com/tr?id=1753512212293395&ev=PageView&noscript=1"
       </a>
       <nav class="nav__links">
         <a href="services.html" data-i18n="nav.services">Servicios</a>
-        <a href="why-us.html" data-i18n="nav.why">Por Que Nosotros</a>
+        <a href="why-us.html" data-i18n="nav.why">Por Qué Nosotros</a>
         <a href="process.html" data-i18n="nav.process">Proceso</a>
         <a href="blog/" data-i18n="nav.blog">Blog</a>
         <a href="diagnostico.html" data-i18n="nav.diag">Diagnóstico</a>
@@ -128,32 +128,57 @@ src="https://www.facebook.com/tr?id=1753512212293395&ev=PageView&noscript=1"
 
   <!-- HERO -->
   <section class="hero">
-    <div class="hero__texture"></div>
-    <div class="container hero__inner">
-      <h1 class="hero__headline">
-          Sabe qué tienes<br />y <em>quién te debe. Hoy.</em>
-        </h1>
-      <p class="hero__sub">
-          BlackScale construye el sistema de inventario, punto de venta y cartera hecho a la medida de tu negocio. Visitamos tu local, entregamos en 15 a 20 días a precio fijo y capacitamos a tu equipo en persona.
-        </p>
-      <div class="hero__cta">
-        <a href="#contacto" class="btn btn--primary">Agenda tu diagnóstico gratis</a>
-        <a href="services.html" class="btn btn--outline">Ver qué incluye</a>
+    <img class="hero__flourish" src="Floritura blanca 11.svg" alt="" aria-hidden="true">
+    <div class="hero__inner" id="demo">
+      <div class="hero__pick" role="group" aria-labelledby="pickLabel">
+        <span id="pickLabel">Tengo una</span>
+        <button type="button" data-biz="bodega" aria-pressed="true">bodega</button>
+        <button type="button" data-biz="joyeria" aria-pressed="false">joyería</button>
+        <button type="button" data-biz="tecnologia" aria-pressed="false">tienda de tecnología</button>
+        <button type="button" data-biz="importadora" aria-pressed="false">importadora</button>
+        <button type="button" data-biz="distribuidora" aria-pressed="false">distribuidora</button>
       </div>
-      <div class="hero__stats">
-        <div class="stat">
-          <span class="stat__label">Precio fijo</span>
+      <div class="hero__text">
+        <h1 class="hero__headline"><span id="heroSay">«Eso debe estar por allá atrás.»</span> <em id="heroPunch">Deja de buscar.</em></h1>
+        <p class="hero__sub"><strong id="heroHook">Mira desde el celular cuánto hay y en qué bodega.</strong> Un solo sistema para el inventario, las ventas y la cartera de <span id="heroBiz">tu bodega</span>, hecho a la medida. Vamos a tu local y entrenamos a tu equipo en persona.</p>
+        <div class="hero__cta">
+          <a href="#contacto" class="btn hero__btn">Agenda tu diagnóstico gratis</a>
+          <a href="services.html" class="hero__link">Ver qué incluye</a>
         </div>
-        <div class="stat__divider"></div>
-        <div class="stat">
-          <span class="stat__label">Listo en 15 a 20 días</span>
-        </div>
-        <div class="stat__divider"></div>
-        <div class="stat">
-          <span class="stat__label">30 días de garantía</span>
+      </div>
+
+      <div class="demo">
+        <div class="demo__screen">
+          <div class="demo__title">
+            <label for="demoName">Así se vería en</label>
+            <input id="demoName" type="text" maxlength="32" autocomplete="organization" placeholder="escribe el nombre de tu negocio">
+          </div>
+          <div class="demo__ask" role="group" aria-label="Pregúntale al sistema">
+            <button type="button" data-ask="stock" aria-pressed="true">¿Cuánto me queda?</button>
+            <button type="button" data-ask="ventas" aria-pressed="false">¿Cuánto vendí hoy?</button>
+            <button type="button" data-ask="cartera" aria-pressed="false">¿Quién me debe?</button>
+          </div>
+          <div class="demo__answer" id="demoAnswer" aria-live="polite">
+            <p class="demo__caption">Silla plegable negra</p>
+            <p class="demo__total">331 <small>sillas</small></p>
+            <ul class="demo__rows">
+              <li><span class="demo__name">Bodega 1</span><span class="demo__bar"><i style="width:100%"></i></span><span class="demo__val">240</span></li>
+              <li><span class="demo__name">Bodega 2</span><span class="demo__bar"><i style="width:36%"></i></span><span class="demo__val">86</span></li>
+              <li class="is-alert"><span class="demo__name">Punto de venta</span><span class="demo__bar"><i style="width:3%"></i></span><span class="demo__val">5</span></li>
+            </ul>
+            <p class="demo__note is-alert">Punto de venta bajo el mínimo. Traslada desde Bodega 1.</p>
+          </div>
+          <p class="demo__foot">Datos de ejemplo. El de <span id="demoFoot">tu bodega</span> lleva tus productos.</p>
         </div>
       </div>
     </div>
+
+    <ul class="hero__facts">
+      <li><strong>Precio fijo</strong>Sabes cuánto pagas antes de empezar.</li>
+      <li><strong>15 a 20 días</strong>Entrega con tu inventario ya cargado.</li>
+      <li><strong>En tu local</strong>Visita previa y capacitación en persona.</li>
+      <li><strong>30 días de garantía</strong>Corregimos cualquier error sin costo.</li>
+    </ul>
   </section>
 
   <div class="section-bridge" aria-hidden="true">
@@ -555,6 +580,82 @@ src="https://www.facebook.com/tr?id=1753512212293395&ev=PageView&noscript=1"
     </svg>
   </button>
 
+  <script>
+    // Demo del hero: el visitante elige su negocio y le hace una pregunta al sistema.
+    // Los totales se calculan a partir de las filas.
+    // Enlace personalizado para un cliente: ?negocio=joyeria&nombre=Joyería Altamira
+    (function(){
+      var DATA={
+        bodega:{biz:'tu bodega',say:'«Eso debe estar por allá atrás.»',punch:'Deja de buscar.',hook:'Mira desde el celular cuánto hay y en qué bodega.',ask:'stock',
+          stock:{item:'Silla plegable negra',unit:'sillas',rows:[['Bodega 1',240],['Bodega 2',86],['Punto de venta',5,1]],note:'Punto de venta bajo el mínimo. Traslada desde Bodega 1.'},
+          ventas:{n:22,rows:[['Efectivo',1350000],['Transferencia',4900000],['Datáfono',1150000]]},
+          cartera:[['Eventos Altamira',3800000,'Venció hace 14 días',1],['Salón Los Robles',1450000,'Vence en 6 días'],['Don Jairo, alquiler de sillas',720000,'Vence en 3 días']]},
+        joyeria:{biz:'tu joyería',say:'«¿Ese anillo se vendió o está en el taller?»',punch:'Deja de adivinar.',hook:'Cada pieza con su lugar: vitrina, caja fuerte o taller.',ask:'stock',
+          stock:{item:'Anillo de esmeralda, oro 18 k',unit:'piezas',rows:[['Vitrina',1,1],['Caja fuerte',3],['Taller',2]],note:'Queda una sola en vitrina. Tienes tres más en la caja fuerte.'},
+          ventas:{n:9,rows:[['Efectivo',980000],['Transferencia',2650000],['Datáfono',3120000]]},
+          cartera:[['Camila y Andrés, argollas',1900000,'Venció hace 5 días',1],['Doña Marta, cadena',640000,'Vence en 2 días'],['Laura, aretes',380000,'Vence en 15 días']]},
+        tecnologia:{biz:'tu tienda de tecnología',say:'«Déjame reviso si nos queda.»',punch:'Y el cliente se fue.',hook:'Contéstale en segundos, sin salir del mostrador.',ask:'stock',
+          stock:{item:'Cargador USB-C de 65 W',unit:'unidades',rows:[['Vitrina',3,1],['Bodega',42],['Segundo local',16]],note:'Quedan tres en vitrina. Hay 42 en la bodega.'},
+          ventas:{n:26,rows:[['Efectivo',1120000],['Transferencia',3480000],['Datáfono',5250000]]},
+          cartera:[['Colegio San Luis, tabletas',5600000,'Venció hace 9 días',1],['Café Altamira, portátil',2300000,'Vence en 6 días'],['Paola, celular separado',450000,'Vence en 4 días']]},
+        importadora:{biz:'tu importadora',say:'«Llama a Medellín a ver cuánto queda.»',punch:'Míralo tú.',hook:'Todas tus bodegas en una pantalla, sin llamar a nadie.',ask:'stock',
+          stock:{item:'Audífonos inalámbricos, caja por 40',unit:'cajas',rows:[['Bodega Bogotá',310],['Bodega Medellín',9,1],['Punto de venta',24]],note:'Medellín está bajo el mínimo. Traslada desde Bogotá.'},
+          ventas:{n:12,rows:[['Efectivo',1800000],['Transferencia',18600000],['Datáfono',2400000]]},
+          cartera:[['Mayorista San José',14200000,'Venció hace 16 días',1],['Comercial Los Andes',8900000,'Vence en 9 días'],['Tienda La Esquina',1750000,'Vence en 5 días']]},
+        distribuidora:{biz:'tu distribuidora',say:'«La otra semana te pago.»',punch:'Llévale la cuenta.',hook:'Quién te debe, cuánto y desde cuándo, siempre al día.',ask:'cartera',
+          stock:{item:'Aceite de 900 ml, caja por 12',unit:'cajas',rows:[['Bodega principal',320],['Bodega sur',95],['Punto de venta',8,1]],note:'Punto de venta bajo el mínimo. Traslada desde la bodega.'},
+          ventas:{n:38,rows:[['Efectivo',2100000],['Transferencia',8450000],['Datáfono',1350000]]},
+          cartera:[['Supermercado El Vecino',6400000,'Venció hace 21 días',1],['Tienda La Esquina',1250000,'Vence en 7 días'],['Autoservicio Norte',3700000,'Vence en 12 días']]}
+      };
+      var demo=document.getElementById('demo'),out=document.getElementById('demoAnswer');
+      if(!demo||!out)return;
+      var state={biz:'bodega',ask:'stock',name:''},input=document.getElementById('demoName'),empresa=document.getElementById('empresa');
+      function put(id,t){document.getElementById(id).textContent=t;}
+      function cop(n){return '$'+String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.');}
+      function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;}
+      function render(){
+        var d=DATA[state.biz],rows,caption,unit='',note,alert=false,fmt=cop;
+        if(state.ask==='stock'){rows=d.stock.rows.map(function(r){return {n:r[0],v:r[1],a:r[2]};});caption=d.stock.item;unit=d.stock.unit;note=d.stock.note;alert=true;fmt=String;}
+        else if(state.ask==='ventas'){rows=d.ventas.rows.map(function(r){return {n:r[0],v:r[1]};});caption='Ventas de hoy';unit='en '+d.ventas.n+' ventas';note='Cada venta ya descontó su inventario.';}
+        else{rows=d.cartera.map(function(r){return {n:r[0],v:r[1],s:r[2],a:r[3]};});caption='Cuentas por cobrar';unit='en '+rows.length+' cuentas';alert=true;
+          note='Cóbrale hoy a '+rows.filter(function(r){return r.a;})[0].n.split(',')[0]+'.';}
+        var total=rows.reduce(function(a,r){return a+r.v;},0),max=Math.max.apply(null,rows.map(function(r){return r.v;}));
+        out.textContent='';
+        out.appendChild(el('p','demo__caption',caption));
+        var t=el('p','demo__total',fmt(total)+' ');t.appendChild(el('small','',unit));out.appendChild(t);
+        var ul=el('ul','demo__rows');
+        rows.forEach(function(r){
+          var li=el('li',r.a?'is-alert':''),name=el('span','demo__name',r.n),bar=el('span','demo__bar'),fill=el('i');
+          if(r.s)name.appendChild(el('small','',r.s));
+          fill.style.width=Math.max(3,Math.round(r.v/max*100))+'%';bar.appendChild(fill);
+          li.appendChild(name);li.appendChild(bar);li.appendChild(el('span','demo__val',fmt(r.v)));ul.appendChild(li);
+        });
+        out.appendChild(ul);
+        out.appendChild(el('p','demo__note'+(alert?' is-alert':''),note));
+        put('heroSay',d.say);put('heroPunch',d.punch);put('heroHook',d.hook);
+        put('heroBiz',state.name||d.biz);put('demoFoot',state.name||d.biz);
+        demo.querySelectorAll('button').forEach(function(b){
+          b.setAttribute('aria-pressed',String(b.dataset.biz===state.biz||b.dataset.ask===state.ask));
+        });
+      }
+      demo.addEventListener('click',function(e){
+        var b=e.target.closest('button');if(!b)return;
+        if(b.dataset.biz){state.biz=b.dataset.biz;state.ask=DATA[state.biz].ask;}else state.ask=b.dataset.ask;
+        render();
+      });
+      // El nombre también queda escrito en el formulario de contacto
+      function setName(v){
+        var before=state.name;state.name=v.trim().slice(0,32);
+        if(empresa&&(!empresa.value||empresa.value===before))empresa.value=state.name;
+        put('heroBiz',state.name||DATA[state.biz].biz);put('demoFoot',state.name||DATA[state.biz].biz);
+      }
+      input.addEventListener('input',function(){setName(input.value);});
+      var q=new URLSearchParams(location.search),qb=q.get('negocio'),qn=q.get('nombre');
+      if(qb&&Object.prototype.hasOwnProperty.call(DATA,qb)){state.biz=qb;state.ask=DATA[qb].ask;}
+      if(qn){input.value=qn.trim().slice(0,32);setName(input.value);}
+      if(qb||qn)render();
+    })();
+  </script>
   <script>
     (function(){
       var btn=document.getElementById('back-to-top');
