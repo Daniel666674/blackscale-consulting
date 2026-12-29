@@ -1,9 +1,44 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NF8WJBGXBX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-NF8WJBGXBX');
+</script>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1753512212293395');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1753512212293395&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
   <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="logo.svg">
+  <link rel="shortcut icon" href="logo.svg">
+  <link rel="apple-touch-icon" href="logo.svg">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Get in Touch — Blackscale Consulting</title>
+  <title>Contacto — Diagnóstico Comercial Gratuito | BlackScale Consulting</title>
+  <meta name="description" content="Agenda tu diagnóstico comercial gratuito con BlackScale Consulting. Cuéntanos tu reto de crecimiento B2B y te respondemos en menos de 24 horas." />
+  <link rel="canonical" href="https://blackscale.consulting/contact.html" />
+  <meta property="og:title" content="Contacto — BlackScale Consulting" />
+  <meta property="og:url" content="https://blackscale.consulting/contact.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_CO" />
+  <meta property="og:site_name" content="BlackScale Consulting" />
   <link rel="stylesheet" href="style.css" />
   <style>
     .field-error {
@@ -44,11 +79,12 @@
         <img src="Horizontal Blanco.svg" class="logo__img" alt="Blackscale">
       </a>
       <nav class="nav__links">
-        <a href="services.html" data-i18n="nav.services">Services</a>
-        <a href="why-us.html" data-i18n="nav.why">Why Us</a>
-        <a href="process.html" data-i18n="nav.process">Process</a>
+        <a href="services.html" data-i18n="nav.services">Servicios</a>
+        <a href="why-us.html" data-i18n="nav.why">Por Qué Nosotros</a>
+        <a href="process.html" data-i18n="nav.process">Proceso</a>
         <a href="blog/" data-i18n="nav.blog">Blog</a>
-        <a href="contact.html" class="btn btn--outline active" data-i18n="nav.cta">Get in Touch</a>
+        <a href="diagnostico.html" data-i18n="nav.diag">Diagnóstico</a>
+        <a href="contact.html" class="btn btn--outline active" data-i18n="nav.cta">Contáctanos</a>
       </nav>
       <button class="nav__burger" aria-label="Open menu">
         <span></span><span></span><span></span>
@@ -58,23 +94,24 @@
 
   <!-- MOBILE MENU -->
   <div class="mobile-menu" id="mobileMenu">
-    <a href="services.html" data-i18n="nav.services">Services</a>
-    <a href="why-us.html" data-i18n="nav.why">Why Us</a>
-    <a href="process.html" data-i18n="nav.process">Process</a>
+    <a href="services.html" data-i18n="nav.services">Servicios</a>
+    <a href="why-us.html" data-i18n="nav.why">Por Qué Nosotros</a>
+    <a href="process.html" data-i18n="nav.process">Proceso</a>
     <a href="blog/" data-i18n="nav.blog">Blog</a>
-    <a href="contact.html" data-i18n="nav.cta">Get in Touch</a>
+    <a href="diagnostico.html" data-i18n="nav.diag">Diagnóstico</a>
+    <a href="contact.html" data-i18n="nav.cta">Contáctanos</a>
     </div>
 
   <!-- PAGE HEADER -->
   <section class="page-header">
     <div class="container">
       <div class="breadcrumb">
-        <a href="index.html" data-i18n="breadcrumb.home">Home</a>
+        <a href="index.html" data-i18n="breadcrumb.home">Inicio</a>
         <span>/</span>
-        <span data-i18n="breadcrumb.contact">Get in Touch</span>
+        <span data-i18n="breadcrumb.contact">Contáctanos</span>
       </div>
-      <div class="page-header__tag" data-i18n="contact.page.tag">Let's Talk</div>
-      <p data-i18n="contact.page.sub">Tell us about your business and where you want to grow. We'll follow up within one business day to book your free strategy call.</p>
+      <div class="page-header__tag" data-i18n="contact.page.tag">Hablemos</div>
+      <p data-i18n="contact.page.sub">Cuéntanos sobre tu negocio y dónde quieres crecer. Te daremos seguimiento en un día hábil para agendar tu llamada de estrategia gratuita.</p>
     </div>
   </section>
 
@@ -82,92 +119,91 @@
   <section class="contact" id="contact">
     <div class="container contact__inner">
       <div class="contact__text">
-        <span class="section-tag" data-i18n="contact.reach_out.tag">Reach Out</span>
-        <h2 data-i18n-html="contact.reach_out.heading">We respond<br /><em>within 24 hours.</em></h2>
-        <p data-i18n="contact.reach_out.sub">No gatekeeping, no junior account rep. You'll hear directly from one of our founders within one business day.</p>
+        <span class="section-tag" data-i18n="contact.reach_out.tag">Comunícate</span>
+        <h2 data-i18n-html="contact.reach_out.heading">Respondemos<br /><em>en menos de 24 horas.</em></h2>
+        <p data-i18n="contact.reach_out.sub">Sin intermediarios, sin representantes junior. Escucharás directamente de uno de nuestros fundadores en un día hábil.</p>
 
         <div class="contact__info" style="margin-top: 40px;">
-          <a href="mailto:hello@blackscaleconsulting.com">hello@blackscaleconsulting.com</a>
+          <a href="mailto:Servicio@blackscale.consulting">Servicio@blackscale.consulting</a>
         </div>
 
         <div style="margin-top: 52px;">
-          <p style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin-bottom: 20px;" data-i18n="contact.next.label">What happens after you submit</p>
+          <p style="font-size: 17px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin-bottom: 20px;" data-i18n="contact.next.label">Qué sucede después de enviar</p>
           <ol style="list-style: none; display: flex; flex-direction: column; gap: 18px; padding: 0;">
             <li style="display: flex; gap: 16px; align-items: flex-start;">
               <span style="font-family: var(--serif); font-size: 22px; color: var(--burgundy-mid); font-weight: 400; line-height: 1; flex-shrink: 0;">1</span>
               <div>
-                <strong style="display: block; font-size: 13px; font-weight: 600; color: var(--cream-light); margin-bottom: 4px;" data-i18n="contact.next.s1.strong">We review your submission</strong>
-                <span style="font-size: 13px; color: var(--muted); font-weight: 300;" data-i18n="contact.next.s1.span">We read every submission personally — no auto-replies or bots.</span>
+                <strong style="display: block; font-size: 17px; font-weight: 600; color: var(--cream-light); margin-bottom: 4px;" data-i18n="contact.next.s1.strong">Revisamos tu solicitud</strong>
+                <span style="font-size: 17px; color: var(--muted); font-weight: 300;" data-i18n="contact.next.s1.span">Leemos cada solicitud personalmente — sin respuestas automáticas ni bots.</span>
               </div>
             </li>
             <li style="display: flex; gap: 16px; align-items: flex-start;">
               <span style="font-family: var(--serif); font-size: 22px; color: var(--burgundy-mid); font-weight: 400; line-height: 1; flex-shrink: 0;">2</span>
               <div>
-                <strong style="display: block; font-size: 13px; font-weight: 600; color: var(--cream-light); margin-bottom: 4px;" data-i18n="contact.next.s2.strong">We follow up within 24 hours</strong>
-                <span style="font-size: 13px; color: var(--muted); font-weight: 300;" data-i18n="contact.next.s2.span">A founder reaches out to schedule your free strategy call.</span>
+                <strong style="display: block; font-size: 17px; font-weight: 600; color: var(--cream-light); margin-bottom: 4px;" data-i18n="contact.next.s2.strong">Te contactamos en menos de 24 horas</strong>
+                <span style="font-size: 17px; color: var(--muted); font-weight: 300;" data-i18n="contact.next.s2.span">Un fundador se comunica para agendar tu llamada de estrategia gratuita.</span>
               </div>
             </li>
             <li style="display: flex; gap: 16px; align-items: flex-start;">
               <span style="font-family: var(--serif); font-size: 22px; color: var(--burgundy-mid); font-weight: 400; line-height: 1; flex-shrink: 0;">3</span>
               <div>
-                <strong style="display: block; font-size: 13px; font-weight: 600; color: var(--cream-light); margin-bottom: 4px;" data-i18n="contact.next.s3.strong">30-minute strategy call</strong>
-                <span style="font-size: 13px; color: var(--muted); font-weight: 300;" data-i18n="contact.next.s3.span">We diagnose your biggest growth bottleneck — no commitment required.</span>
+                <strong style="display: block; font-size: 17px; font-weight: 600; color: var(--cream-light); margin-bottom: 4px;" data-i18n="contact.next.s3.strong">Llamada de estrategia de 30 minutos</strong>
+                <span style="font-size: 17px; color: var(--muted); font-weight: 300;" data-i18n="contact.next.s3.span">Diagnosticamos tu mayor obstáculo de crecimiento — sin compromiso.</span>
               </div>
             </li>
           </ol>
         </div>
       </div>
 
-      <div>
-        <form class="contact__form" id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-          <input type="hidden" name="_source" value="Blackscale Website" />
-          <input type="hidden" name="_subject" value="New Lead — Blackscale Consulting" />
-
-          <div class="form-row">
-            <div class="form-group">
-              <label for="fname" data-i18n="form.fname">First Name *</label>
-              <input type="text" id="fname" name="fname" placeholder="Alejandro" required data-validate="required" />
-              <span class="field-error" id="fname-err">Please enter your first name</span>
-            </div>
-            <div class="form-group">
-              <label for="lname" data-i18n="form.lname">Last Name *</label>
-              <input type="text" id="lname" name="lname" placeholder="García" required data-validate="required" />
-              <span class="field-error" id="lname-err">Please enter your last name</span>
-            </div>
-          </div>
-          <div class="form-row">
-            <div class="form-group" style="max-width:100%">
-              <label for="company" data-i18n="form.company">Company *</label>
-              <input type="text" id="company" name="company" placeholder="Empresas S.A.S." required data-validate="required" />
-              <span class="field-error" id="company-err">Please enter your company name</span>
-            </div>
-          </div>
-
-          <div class="form-row">
-            <div class="form-group">
-              <label for="email" data-i18n="form.email">Work Email *</label>
-              <input type="email" id="email" name="email" placeholder="alejandro@empresa.com.co" required data-validate="email" />
-              <span class="field-error" id="email-err">Please enter a valid email address</span>
-            </div>
-            <div class="form-group">
-              <label for="phone" data-i18n="form.phone">Phone (optional)</label>
-              <input type="tel" id="phone" name="phone" placeholder="+57 300 123 4567" data-validate="phone" />
-              <span class="field-error" id="phone-err">Please enter a complete phone number</span>
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label for="challenge" data-i18n="form.challenge.label">What's your biggest growth challenge? *</label>
-            <textarea id="challenge" name="challenge" rows="5" data-i18n-placeholder="form.challenge.placeholder" placeholder="Tell us about your current pipeline, revenue goals, or where you're stuck..." required data-validate="required"></textarea>
-              <span class="field-error" id="challenge-err">Please describe your growth challenge</span>
-          </div>
-
-          <button type="submit" class="btn btn--primary btn--full" data-i18n="btn.book_call">Reserva tu llamada</button>
-        </form>
+      <div style="padding-top: 60px;">
+        <!-- HubSpot Form -->
+<form action="https://formspree.io/f/xykbbnwv" method="POST" class="contact-form">
+  <div class="form-group">
+    <label for="nombre">Nombre</label>
+    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+  </div>
+  <div class="form-group">
+    <label for="empresa">Empresa</label>
+    <input type="text" id="empresa" name="empresa" placeholder="Nombre de tu empresa" required>
+  </div>
+  <div class="form-group">
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" placeholder="Tu correo corporativo" required>
+  </div>
+  <div class="form-group">
+    <label for="telefono">Teléfono <span style="opacity:0.6;">(opcional)</span></label>
+    <input type="tel" id="telefono" name="telefono" placeholder="Tu número (opcional)">
+  </div>
+  <button type="submit" class="btn btn--primary">Solicitar diagnóstico gratuito</button>
+</form>
+<script>
+(function() {
+  var form = document.querySelector('.contact-form');
+  if (!form) return;
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    var formData = new FormData(form);
+    fetch(form.action, { method: 'POST', body: formData, headers: { 'Accept': 'application/json' } }).then(function(response) {
+      if (response.ok) {
+        form.reset();
+        form.style.display = 'none';
+        var gate = document.getElementById('calendly-gate');
+        var thanks = document.getElementById('form-thanks');
+        if (gate) gate.style.display = 'block';
+        if (thanks) thanks.style.display = 'block';
+      }
+    });
+  });
+})();
+</script>        <div id="form-thanks" style="display:none; text-align:center; padding:20px;"><h3>¡Gracias! Ahora agenda tu llamada:</h3></div>
+        <div id="calendly-gate" style="display:none; margin-top:2rem; text-align:center;">
+          <p style="margin-bottom:1rem; color:var(--cream-light);" data-i18n="form.gate.p">Tu mensaje fue recibido. Agenda tu llamada de diagnóstico gratuita:</p>
+          <a href="https://calendly.com/julian-vallejo-blackscale/30min" target="_blank" rel="noopener" class="btn btn--primary">Agenda tu llamada</a>
+        </div>
 
         <div class="form-success" id="formSuccess">
-          <h3 data-i18n="form.success.h">Message received.</h3>
-          <p data-i18n="form.success.p">Thank you for reaching out. A founder will be in touch within one business day to schedule your free strategy call.</p>
+          <h3 data-i18n="form.success.h">Mensaje recibido.</h3>
+          <p data-i18n="form.success.p">Gracias por contactarnos. Un fundador se comunicará contigo en un día hábil para programar tu llamada de estrategia gratuita.</p>
         </div>
       </div>
     </div>
@@ -178,10 +214,10 @@
     <div class="footer__cta-strip">
       <div class="container footer__cta-inner">
         <div class="footer__cta-text">
-          <h3 data-i18n="footer.cta.h">Ready to scale your revenue?</h3>
-          <p data-i18n="footer.cta.p">Let's talk about your growth goals. No pitch, just strategy.</p>
+          <h3 data-i18n="footer.cta.h">¿Listo para escalar tus ingresos?</h3>
+          <p data-i18n="footer.cta.p">Hablemos de tus metas de crecimiento.</p>
         </div>
-        <a href="contact.html" class="btn btn--primary" data-i18n="footer.contact_us">Contact Us</a>
+        <a href="contact.html" class="btn btn--primary" data-i18n="footer.contact_us">Contáctanos</a>
       </div>
     </div>
     <div class="footer__main">
@@ -190,7 +226,7 @@
           <a href="index.html" class="logo logo--footer">
             <img src="Horizontal Blanco.svg" class="logo__img" alt="Blackscale">
           </a>
-          <p class="footer__desc" data-i18n="footer.desc">B2B Marketing &amp; Revenue Growth Consulting. We help ambitious companies build structured, measurable growth engines.</p>
+          <p class="footer__desc" data-i18n="footer.desc">Consultoría de Marketing B2B y Crecimiento de Ingresos. Ayudamos a empresas ambiciosas a construir motores de crecimiento estructurados y medibles.</p>
           <div class="footer__contact-info">
             <a href="mailto:Servicio@blackscale.consulting" class="footer__contact-link">
               <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
@@ -205,45 +241,45 @@
           </div>
         </div>
         <div class="footer__col" style="display:none">
-          <h4 class="footer__col-title" data-i18n="footer.col.services">Services</h4>
+          <h4 class="footer__col-title" data-i18n="footer.col.services">Servicios</h4>
           <ul class="footer__col-links">
-            <li><a href="services.html#demand" data-i18n="footer.svc.demand">Demand Generation</a></li>
-            <li><a href="services.html#revops" data-i18n="footer.svc.revops">Revenue Operations</a></li>
-            <li><a href="services.html#sales" data-i18n="footer.svc.sales">Sales Enablement</a></li>
-            <li><a href="services.html#abm" data-i18n="footer.svc.abm">Account-Based Marketing</a></li>
-            <li><a href="services.html#gtm" data-i18n="footer.svc.gtm">Go-to-Market Strategy</a></li>
-            <li><a href="services.html#analytics" data-i18n="footer.svc.analytics">Performance Analytics</a></li>
+            <li><a href="services.html#demand" data-i18n="footer.svc.demand">Pipeline Comercial Predecible</a></li>
+            <li><a href="services.html#revops" data-i18n="footer.svc.revops">Más Reuniones con Decisores</a></li>
+            <li><a href="services.html#sales" data-i18n="footer.svc.sales">Alineación Real: Marketing y Ventas</a></li>
+            <li><a href="services.html#abm" data-i18n="footer.svc.abm">Mayor Velocidad de Cierre</a></li>
+            <li><a href="services.html#gtm" data-i18n="footer.svc.gtm">Expansión a Nuevos Mercados</a></li>
+            <li><a href="services.html#analytics" data-i18n="footer.svc.analytics">Crecimiento Basado en Datos</a></li>
           </ul>
         </div>
         <div class="footer__col">
-          <h4 class="footer__col-title" data-i18n="footer.col.company">Company</h4>
+          <h4 class="footer__col-title" data-i18n="footer.col.company">Empresa</h4>
           <ul class="footer__col-links">
-            <li><a href="why-us.html" data-i18n="footer.co.why">Why Blackscale</a></li>
-            <li><a href="process.html" data-i18n="footer.co.process">Our Process</a></li>
-            <li style="display:none"><a href="why-us.html#founders" data-i18n="footer.co.team">The Team</a></li>
-            <li style="display:none"><a href="why-us.html" data-i18n="footer.co.success">Success Cases</a></li>
-            <li style="display:none"><a href="contact.html" data-i18n="footer.co.careers">Careers</a></li>
-            <li><a href="contact.html" data-i18n="footer.co.contact">Contact</a></li>
+            <li><a href="why-us.html" data-i18n="footer.co.why">Por qué Blackscale</a></li>
+            <li><a href="process.html" data-i18n="footer.co.process">Nuestro Proceso</a></li>
+            <li style="display:none"><a href="why-us.html#founders" data-i18n="footer.co.team">El Equipo</a></li>
+            <li style="display:none"><a href="why-us.html" data-i18n="footer.co.success">Casos de Éxito</a></li>
+            <li style="display:none"><a href="contact.html" data-i18n="footer.co.careers">Carreras</a></li>
+            <li><a href="contact.html" data-i18n="footer.co.contact">Contacto</a></li>
           </ul>
         </div>
         <div class="footer__col">
-          <h4 class="footer__col-title" data-i18n="footer.col.legal">Legal &amp; Policies</h4>
+          <h4 class="footer__col-title" data-i18n="footer.col.legal">Legal y Políticas</h4>
           <ul class="footer__col-links">
-            <li><a href="legal.html#privacy" data-i18n="footer.legal.privacy">Privacy Policy</a></li>
-            <li><a href="legal.html#data-management" data-i18n="footer.legal.data">Data Management</a></li>
-            <li><a href="legal.html#terms" data-i18n="footer.legal.terms">Terms of Service</a></li>
-            <li><a href="legal.html#cookies" data-i18n="footer.legal.cookie">Cookie Policy</a></li>
-            <li><a href="legal.html#accessibility" data-i18n="footer.legal.access">Accessibility</a></li>
+            <li><a href="legal.html#privacy" data-i18n="footer.legal.privacy">Política de Privacidad</a></li>
+            <li><a href="legal.html#data-management" data-i18n="footer.legal.data">Gestión de Datos</a></li>
+            <li><a href="legal.html#terms" data-i18n="footer.legal.terms">Términos de Servicio</a></li>
+            <li><a href="legal.html#cookies" data-i18n="footer.legal.cookie">Política de Cookies</a></li>
+            <li><a href="legal.html#accessibility" data-i18n="footer.legal.access">Accesibilidad</a></li>
           </ul>
         </div>
       </div>
     </div>
     <div class="footer__bottom">
       <div class="container footer__bottom-inner">
-        <p class="footer__copy" data-i18n="footer.copy">&copy; 2026 Blackscale Consulting. All rights reserved.</p>
+        <p class="footer__copy" data-i18n="footer.copy">© 2026 Blackscale Consulting. Todos los derechos reservados.</p>
         <div class="footer__bottom-links">
-          <a href="legal.html#privacy" data-i18n="footer.bottom.privacy">Privacy</a>
-          <a href="legal.html#terms" data-i18n="footer.bottom.terms">Terms</a>
+          <a href="legal.html#privacy" data-i18n="footer.bottom.privacy">Privacidad</a>
+          <a href="legal.html#terms" data-i18n="footer.bottom.terms">Términos</a>
           <a href="legal.html#cookies" data-i18n="footer.bottom.cookies">Cookies</a>
         </div>
       </div>
@@ -252,7 +288,7 @@
 
   <button id="back-to-top" aria-label="Back to top"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg></button>
 
-  <script src="translations.js"></script>
   <script src="script.js"></script>
+
 </body>
 </html>

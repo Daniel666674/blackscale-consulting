@@ -292,8 +292,8 @@
 
     es: {
       // NAV
-      'nav.services': 'Qu\u00e9 hacemos',
-      'nav.why': 'Por qu\u00e9 nosotros',
+      'nav.services': 'Servicios',
+      'nav.why': 'Por Qué Nosotros',
       'nav.process': 'Proceso',
       'nav.cta': 'Cont\u00e1ctanos',
 
