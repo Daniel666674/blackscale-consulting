@@ -476,12 +476,12 @@ a { color: inherit; text-decoration: none; }
 .demo__biz {
   display: flex;
   flex-wrap: wrap;
-  gap: 4px;
+  gap: 2px;
   margin-bottom: 14px;
 }
 .demo__biz button {
   min-height: 44px;
-  padding: 6px 16px;
+  padding: 6px 13px;
   font-size: 19px;
   color: var(--cream);
   border-radius: 100px;
@@ -522,7 +522,7 @@ a { color: inherit; text-decoration: none; }
 }
 .demo__caption { font-size: 21px; line-height: 1.3; color: #4a443d; }
 .demo__total {
-  font-size: clamp(52px, 6vw, 80px);
+  font-size: clamp(50px, 5vw, 70px);
   line-height: 1.05;
   letter-spacing: -0.02em;
   color: var(--burgundy);
@@ -533,7 +533,7 @@ a { color: inherit; text-decoration: none; }
 .demo__rows { list-style: none; margin-top: 16px; }
 .demo__rows li {
   display: grid;
-  grid-template-columns: minmax(0, 1.9fr) minmax(0, 0.8fr) 104px;
+  grid-template-columns: minmax(0, 1.9fr) minmax(0, 0.75fr) 114px;
   gap: 16px;
   align-items: center;
   min-height: 61px;
@@ -589,7 +589,7 @@ a { color: inherit; text-decoration: none; }
   .demo__biz button { padding: 6px 13px; font-size: 18px; }
   .demo__ask button { font-size: 18px; }
   .demo__answer { padding: 22px 20px 0; }
-  .demo__rows li { grid-template-columns: minmax(0, 1fr) 54px 92px; gap: 12px; }
+  .demo__rows li { grid-template-columns: minmax(0, 1fr) 40px 102px; gap: 10px; }
   .demo__total small { display: block; margin-top: 4px; line-height: 1.3; }
   .demo__val { font-size: 20px; }
   .demo__note { margin-inline: -20px; padding-inline: 20px; font-size: 19px; }

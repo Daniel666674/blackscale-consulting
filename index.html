@@ -132,7 +132,7 @@ src="https://www.facebook.com/tr?id=1753512212293395&ev=PageView&noscript=1"
     <div class="hero__inner">
       <div class="hero__text">
         <h1 class="hero__headline">Pregúntale<br />a tu negocio.<br /><em>Que te conteste ya.</em></h1>
-        <p class="hero__sub"><strong id="heroHook">Cada pieza vale demasiado para vivir en un cuaderno.</strong> Construimos el sistema de inventario, ventas y cartera a la medida de <span id="heroBiz">tu joyería</span>. Vamos a tu local, vemos cómo trabajas y entrenamos a tu equipo en persona.</p>
+        <p class="hero__sub"><strong id="heroHook">Si nadie recuerda dónde quedó, es como si no lo tuvieras.</strong> Construimos el sistema de inventario, ventas y cartera a la medida de <span id="heroBiz">tu bodega</span>. Vamos a tu local, vemos cómo trabajas y entrenamos a tu equipo en persona.</p>
         <div class="hero__cta">
           <a href="#contacto" class="btn hero__btn">Agenda tu diagnóstico gratis</a>
           <a href="services.html" class="hero__link">Ver qué incluye</a>
@@ -141,9 +141,10 @@ src="https://www.facebook.com/tr?id=1753512212293395&ev=PageView&noscript=1"
 
       <div class="demo" id="demo">
         <div class="demo__biz" role="group" aria-label="Elige tu tipo de negocio">
-          <button type="button" data-biz="joyeria" aria-pressed="true">Joyería</button>
-          <button type="button" data-biz="tienda" aria-pressed="false">Tienda</button>
-          <button type="button" data-biz="taller" aria-pressed="false">Taller</button>
+          <button type="button" data-biz="bodega" aria-pressed="true">Bodega</button>
+          <button type="button" data-biz="joyeria" aria-pressed="false">Joyería</button>
+          <button type="button" data-biz="tecnologia" aria-pressed="false">Tecnología</button>
+          <button type="button" data-biz="importadora" aria-pressed="false">Importadora</button>
           <button type="button" data-biz="distribuidora" aria-pressed="false">Distribuidora</button>
         </div>
         <div class="demo__screen">
@@ -153,14 +154,14 @@ src="https://www.facebook.com/tr?id=1753512212293395&ev=PageView&noscript=1"
             <button type="button" data-ask="cartera" aria-pressed="false">¿Quién me debe?</button>
           </div>
           <div class="demo__answer" id="demoAnswer" aria-live="polite">
-            <p class="demo__caption">Anillo de esmeralda, oro 18 k</p>
-            <p class="demo__total">6 <small>piezas</small></p>
+            <p class="demo__caption">Silla plegable negra</p>
+            <p class="demo__total">331 <small>sillas</small></p>
             <ul class="demo__rows">
-              <li class="is-alert"><span class="demo__name">Vitrina</span><span class="demo__bar"><i style="width:33%"></i></span><span class="demo__val">1</span></li>
-              <li><span class="demo__name">Caja fuerte</span><span class="demo__bar"><i style="width:100%"></i></span><span class="demo__val">3</span></li>
-              <li><span class="demo__name">Taller</span><span class="demo__bar"><i style="width:67%"></i></span><span class="demo__val">2</span></li>
+              <li><span class="demo__name">Bodega 1</span><span class="demo__bar"><i style="width:100%"></i></span><span class="demo__val">240</span></li>
+              <li><span class="demo__name">Bodega 2</span><span class="demo__bar"><i style="width:36%"></i></span><span class="demo__val">86</span></li>
+              <li class="is-alert"><span class="demo__name">Punto de venta</span><span class="demo__bar"><i style="width:3%"></i></span><span class="demo__val">5</span></li>
             </ul>
-            <p class="demo__note is-alert">Queda una sola en vitrina. Tienes tres más en la caja fuerte.</p>
+            <p class="demo__note is-alert">Punto de venta bajo el mínimo. Traslada desde Bodega 1.</p>
           </div>
           <p class="demo__foot">Datos de ejemplo. El tuyo lleva tus productos, bodegas y clientes.</p>
         </div>
@@ -576,21 +577,25 @@ src="https://www.facebook.com/tr?id=1753512212293395&ev=PageView&noscript=1"
 
   <script>
     // Demo del hero: el visitante elige su negocio y le hace una pregunta al sistema.
-    // Los totales se calculan a partir de las filas. Enlace directo: index.html?negocio=taller
+    // Los totales se calculan a partir de las filas. Enlace directo: index.html?negocio=joyeria
     (function(){
       var DATA={
+        bodega:{biz:'tu bodega',hook:'Si nadie recuerda dónde quedó, es como si no lo tuvieras.',
+          stock:{item:'Silla plegable negra',unit:'sillas',rows:[['Bodega 1',240],['Bodega 2',86],['Punto de venta',5,1]],note:'Punto de venta bajo el mínimo. Traslada desde Bodega 1.'},
+          ventas:{n:22,rows:[['Efectivo',1350000],['Transferencia',4900000],['Datáfono',1150000]]},
+          cartera:[['Eventos Altamira',3800000,'Venció hace 14 días',1],['Salón Los Robles',1450000,'Vence en 6 días'],['Don Jairo, alquiler de sillas',720000,'Vence en 3 días']]},
         joyeria:{biz:'tu joyería',hook:'Cada pieza vale demasiado para vivir en un cuaderno.',
           stock:{item:'Anillo de esmeralda, oro 18 k',unit:'piezas',rows:[['Vitrina',1,1],['Caja fuerte',3],['Taller',2]],note:'Queda una sola en vitrina. Tienes tres más en la caja fuerte.'},
           ventas:{n:9,rows:[['Efectivo',980000],['Transferencia',2650000],['Datáfono',3120000]]},
           cartera:[['Camila y Andrés, argollas',1900000,'Venció hace 5 días',1],['Doña Marta, cadena',640000,'Vence en 2 días'],['Laura, aretes',380000,'Vence en 15 días']]},
-        tienda:{biz:'tu tienda',hook:'Te preguntan por la talla y tú ya sabes si está.',
-          stock:{item:'Camisa de lino blanca, talla M',unit:'camisas',rows:[['Tienda',2,1],['Bodega',14],['Segundo local',5]],note:'Quedan dos en tienda. Sube más desde la bodega.'},
-          ventas:{n:31,rows:[['Efectivo',710000],['Transferencia',1360000],['Datáfono',1890000]]},
-          cartera:[['Colegio San Luis, uniformes',2240000,'Venció hace 9 días',1],['Boutique La 85',890000,'Vence en 6 días'],['Paola, separado',160000,'Vence en 4 días']]},
-        taller:{biz:'tu taller',hook:'El repuesto está. La pregunta es en qué estante.',
-          stock:{item:'Pastillas de freno delanteras',unit:'juegos',rows:[['Estante',2,1],['Bodega',11],['Segunda sede',4]],note:'Quedan dos juegos a la mano. Hay once en la bodega.'},
-          ventas:{n:14,rows:[['Efectivo',890000],['Transferencia',1420000],['Datáfono',960000]]},
-          cartera:[['Transportes Andes, flota',3150000,'Venció hace 18 días',1],['Don Jairo, taxi',540000,'Vence en 5 días'],['Natalia, camioneta',310000,'Vence en 10 días']]},
+        tecnologia:{biz:'tu tienda de tecnología',hook:'Lo que no rota este mes vale menos el siguiente.',
+          stock:{item:'Cargador USB-C de 65 W',unit:'unidades',rows:[['Vitrina',3,1],['Bodega',42],['Segundo local',16]],note:'Quedan tres en vitrina. Hay 42 en la bodega.'},
+          ventas:{n:26,rows:[['Efectivo',1120000],['Transferencia',3480000],['Datáfono',5250000]]},
+          cartera:[['Colegio San Luis, tabletas',5600000,'Venció hace 9 días',1],['Café Altamira, portátil',2300000,'Vence en 6 días'],['Paola, celular separado',450000,'Vence en 4 días']]},
+        importadora:{biz:'tu importadora',hook:'Tu mercancía ya cruzó el mar. Que no se pierda en la bodega.',
+          stock:{item:'Audífonos inalámbricos, caja por 40',unit:'cajas',rows:[['Bodega Bogotá',310],['Bodega Medellín',9,1],['Punto de venta',24]],note:'Medellín está bajo el mínimo. Traslada desde Bogotá.'},
+          ventas:{n:12,rows:[['Efectivo',1800000],['Transferencia',18600000],['Datáfono',2400000]]},
+          cartera:[['Mayorista San José',14200000,'Venció hace 16 días',1],['Comercial Los Andes',8900000,'Vence en 9 días'],['Tienda La Esquina',1750000,'Vence en 5 días']]},
         distribuidora:{biz:'tu distribuidora',hook:'Vendes a crédito. Que ningún cliente se te pierda de la lista.',
           stock:{item:'Aceite de 900 ml, caja por 12',unit:'cajas',rows:[['Bodega principal',320],['Bodega sur',95],['Punto de venta',8,1]],note:'Punto de venta bajo el mínimo. Traslada desde la bodega.'},
           ventas:{n:38,rows:[['Efectivo',2100000],['Transferencia',8450000],['Datáfono',1350000]]},
@@ -598,7 +603,7 @@ src="https://www.facebook.com/tr?id=1753512212293395&ev=PageView&noscript=1"
       };
       var demo=document.getElementById('demo'),out=document.getElementById('demoAnswer');
       if(!demo||!out)return;
-      var state={biz:'joyeria',ask:'stock'};
+      var state={biz:'bodega',ask:'stock'};
       function cop(n){return '$'+String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.');}
       function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;}
       function render(){
